@@ -1,0 +1,49 @@
+# Dependencias
+node_modules
+npm-debug.log
+
+# Build outputs
+dist
+build
+.vite
+
+# Archivos de desarrollo
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Documentación
+*.md
+documentations/
+
+# Logs
+*.log
+logs/
+
+# Storage (si no es necesario)
+storage/
+
+# Servidor de impresión (si no es necesario en Docker)
+servidor-impresion-nodejs/
+
